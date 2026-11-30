@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://navjeetmalli-pixel.github.io/euchre-rotation-charts/sitemap.xml
