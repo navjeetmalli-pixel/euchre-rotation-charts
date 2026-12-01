@@ -67,6 +67,8 @@ const home = `<h1>Free Euchre Rotation Charts, 8 to 40 Players</h1>
 <p>Tables seat four. Each round you play with a different partner against a different pair, then move to the table the chart gives you. With 9, 13, 17 or any count that leaves people over, the extras sit out a round and get a set sit-out score, and the chart rotates who sits out so it is fair. A standard night is 8 rounds (7 for 8 players) and takes about two and a half hours with a 15-minute timer per round.</p>`;
 writeFileSync(`${OUT}/index.html`, page({ title: 'Free Euchre Rotation Charts for 8 to 40 Players (No Repeat Partners)', desc: 'Free progressive euchre rotation charts for every headcount from 8 to 40 players. No repeat partners, fair sit-outs, checked by computer.', path: '', body: home }));
 writeFileSync(`${OUT}/.nojekyll`, '');
+// Google Search Console ownership file: must stay on the site or verification lapses.
+writeFileSync(`${OUT}/google20bbab70093a3470.html`, 'google-site-verification: google20bbab70093a3470.html');
 if (BASE) {
   writeFileSync(`${OUT}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', ...counts.map(n => slug(n) + '/')].map(u => `<url><loc>${BASE}/${u}</loc></url>`).join('')}</urlset>`);
   writeFileSync(`${OUT}/robots.txt`, `User-agent: *\nAllow: /\nSitemap: ${BASE}/sitemap.xml\n`);
